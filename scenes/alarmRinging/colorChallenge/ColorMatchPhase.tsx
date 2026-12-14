@@ -263,7 +263,7 @@ const styles = StyleSheet.create({
     opacity: 0.55,
   },
   checkingOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     justifyContent: 'center',
     alignItems: 'center',
     backgroundColor: 'rgba(255,255,255,0.5)',
@@ -312,7 +312,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   resultOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: colors.background,
     justifyContent: 'center',
   },
@@ -362,7 +362,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   toastOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     justifyContent: 'flex-end',
     paddingHorizontal: 12,
     paddingBottom: 20,

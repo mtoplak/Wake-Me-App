@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { ComponentRef, useEffect, useMemo, useRef, useState } from 'react';
 import {
   View,
   Text,
@@ -494,7 +494,7 @@ function WheelColumn({
   );
 
   const initialExtIdx = WHEEL_CENTER_COPY * length + selectedIndex;
-  const scrollRef = useRef<ScrollView>(null);
+  const scrollRef = useRef<ComponentRef<typeof ScrollView>>(null);
   const userScrollingRef = useRef(false);
   const programmaticScrollRef = useRef(false);
   const isMountedRef = useRef(false);

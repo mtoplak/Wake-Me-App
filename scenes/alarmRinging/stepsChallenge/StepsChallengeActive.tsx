@@ -148,7 +148,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.accentSoft,
   },
   ringCenter: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     alignItems: 'center',
     justifyContent: 'center',
   },

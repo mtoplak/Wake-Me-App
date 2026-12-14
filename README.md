@@ -116,7 +116,7 @@ The app is built on top of an Expo + React Native boilerplate. The sections belo
 
 ## 🎯 Pre-configured Features
 
-- 📱 **Expo SDK 54** with React 19.1 and React Native 0.81.5
+- 📱 **Expo SDK 58** with React 19.3 and React Native 0.88
 - 🏗️ **New Architecture** enabled by default for optimal performance
 - 🧭 **Expo Router v6** with flat config for file-based routing
 - 🎨 **Light/Dark theme** support with automatic detection
@@ -131,7 +131,7 @@ The app is built on top of an Expo + React Native boilerplate. The sections belo
 
 ## 🗒️ Requirements
 
-- [Node: 20.x or higher](https://nodejs.org/en)
+- [Node: 22.13 or higher](https://nodejs.org/en)
 - [Expo CLI](https://docs.expo.dev/more/expo-cli/)
 - [EAS CLI](https://docs.expo.dev/build/setup/) (for builds and deployment)
 

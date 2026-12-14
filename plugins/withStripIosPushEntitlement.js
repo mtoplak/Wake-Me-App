@@ -5,7 +5,7 @@
 // declare Push Notifications. When STRIP_IOS_PUSH=1 is set, we strip that
 // entitlement during prebuild so a Personal Team can sign the dev build.
 // Local notifications keep working — only remote push delivery is disabled.
-const { withEntitlementsPlist } = require('@expo/config-plugins');
+const { withEntitlementsPlist } = require('expo/config-plugins');
 
 const withStripIosPushEntitlement = config => {
   if (process.env.STRIP_IOS_PUSH !== '1') return config;

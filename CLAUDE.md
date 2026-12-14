@@ -6,12 +6,12 @@ This React Native Expo project follows specific patterns and uses built-in featu
 
 **Technology Stack:**
 
-- React Native with Expo SDK 54
+- React Native with Expo SDK 58
 - TypeScript (strict mode)
-- Expo Router v6 (flat config)
+- Expo Router v58 (flat config)
 - Redux Toolkit for state management
 - ESLint 9 with flat config
-- React 19.1 and React Native 0.81.4
+- React 19.3 and React Native 0.88
 
 ## Always Use These Built-in Features
 
@@ -183,11 +183,11 @@ import { useDataPersist } from '@/hooks';
 
 ## Architecture Notes
 
-- Project upgraded to Expo SDK 54
-- Using React 19.1 with React Native 0.81.4
+- Project upgraded to Expo SDK 58
+- Using React 19.3 with React Native 0.88
 - ESLint 9 with flat config
 - Directory "pages" was renamed to "scenes"
-- TypeScript strict mode enabled (v5.9.2)
+- TypeScript strict mode enabled (v6.0)
 - Custom theme system with dark/light support
 - SafeAreaView imported from react-native-safe-area-context (not React Native)
 - Required peer dependencies: @expo/metro-runtime, react-native-worklets

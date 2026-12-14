@@ -130,7 +130,7 @@ const styles = StyleSheet.create({
   },
   fallbackBtnText: { color: colors.white, fontWeight: '700', fontSize: 15 },
   frameWrap: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -173,7 +173,7 @@ const styles = StyleSheet.create({
     borderBottomRightRadius: 6,
   },
   overlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     // Soften the centered frame's overlay text shadows on Android.
     ...Platform.select({ android: { elevation: 0 } }),
   },

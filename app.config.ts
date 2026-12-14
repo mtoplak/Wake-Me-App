@@ -45,7 +45,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
         'expo-build-properties',
         {
           // @react-native-ml-kit/image-labeling requires iOS 15.5+
-          ios: { deploymentTarget: '15.5' },
+          ios: { deploymentTarget: '16.4' },
         },
       ],
       [

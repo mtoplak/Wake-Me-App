@@ -5,7 +5,6 @@
     "scheme": "wake-me-app",
     "version": "3.0.0",
     "owner": "mtoplak",
-    "newArchEnabled": true,
     "platforms": [
       "ios",
       "android",
@@ -14,14 +13,6 @@
     "orientation": "portrait",
     "icon": "./assets/images/alarm-clock-icon.png",
     "userInterfaceStyle": "automatic",
-    "splash": {
-      "backgroundColor": "#ffffff",
-      "dark": {
-        "backgroundColor": "#101212"
-      },
-      "image": "./assets/images/alarm-clock-splash.png",
-      "resizeMode": "contain"
-    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.mtoplak.wakemeapp",

@@ -35,14 +35,18 @@ export default function TabLayout() {
         name="myAlarms"
         options={{
           title: t.tabs.alarms,
-          tabBarIcon: ({ color }) => <Ionicons name="alarm-outline" size={24} color={color} />,
+          tabBarIcon: ({ color }) => (
+            <Ionicons name="alarm-outline" size={24} color={color as string} />
+          ),
         }}
       />
       <Tabs.Screen
         name="streak"
         options={{
           title: t.tabs.streak,
-          tabBarIcon: ({ color }) => <MaterialCommunityIcons name="fire" size={24} color={color} />,
+          tabBarIcon: ({ color }) => (
+            <MaterialCommunityIcons name="fire" size={24} color={color as string} />
+          ),
         }}
       />
       <Tabs.Screen
@@ -61,7 +65,7 @@ export default function TabLayout() {
         options={{
           title: t.tabs.quotes,
           tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons name="format-quote-close" size={24} color={color} />
+            <MaterialCommunityIcons name="format-quote-close" size={24} color={color as string} />
           ),
         }}
       />
@@ -69,7 +73,9 @@ export default function TabLayout() {
         name="settings"
         options={{
           title: t.tabs.settings,
-          tabBarIcon: ({ color }) => <Ionicons name="settings-outline" size={24} color={color} />,
+          tabBarIcon: ({ color }) => (
+            <Ionicons name="settings-outline" size={24} color={color as string} />
+          ),
         }}
       />
     </Tabs>

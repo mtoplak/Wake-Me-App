@@ -12,7 +12,7 @@ function useColorSchemaForMobile(): ColorSchemeResult {
   const colorScheme = useRNColorScheme();
   const isDark = colorScheme === 'dark';
   const isLight = colorScheme === 'light';
-  return { colorScheme, isDark, isLight };
+  return { colorScheme: colorScheme ?? 'light', isDark, isLight };
 }
 
 function useColorSchemeForWeb(): ColorSchemeResult {
